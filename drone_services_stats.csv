@@ -1,0 +1,15 @@
+service,revenue_aud,average_aud,max_aud,min_aud,range_price_aud
+coastal_erosion_survey,5350,2675,2750,2600,150
+construction_progress,7900,1975,2100,1850,250
+corridor_mapping,14000,7000,7200,6800,400
+crop_health_mapping,8000,2666,2900,2450,450
+habitat_survey,11050,2762,3900,1600,2300
+orchard_mapping,2400,2400,2400,2400,0
+orthomosaic,4600,2300,2350,2250,100
+roof_inspection,4630,1157,1350,980,370
+site_inspection,1100,1100,1100,1100,0
+stockpile_volume,6350,3175,3250,3100,150
+thermal_inspection,17950,2991,3550,2150,1400
+topographic_survey,12650,4216,4350,4100,250
+vegetation_mapping,5550,2775,2800,2750,50
+wetland_survey,1750,1750,1750,1750,0

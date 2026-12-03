@@ -1,0 +1,19 @@
+job_number,site_code,request_date,planned_start,service,job_status,quote_aud,pilot,priority_level,weather_hold
+JB-3020,ST-2001,2026-04-02,09/04/2026 06:45,crop health mapping,Complete,2650,P-01,Normal,N
+JB-3021,ST-2003,04/04/26 10:30,2026-04-12 07:00,Construction progress,Completed,"$2,050",P-02,HIGH,No
+JB-3022,ST-2005,"Apr 6, 2026",2026-04-14T05:50:00+09:30,Thermal inspection,Completed,"3,350.00",P-03,Urgent,false
+JB-3023,ST-2010,2026/04/09,17-04-2026 07:15,Vegetation Mapping,completed ,2800,P-04,normal,N
+JB-3024,ST-2008,13/04/2026,2026-04-21 06:30,Orchard mapping,Cancelled,"$2,400",P-03,Low,Y
+JB-3025,ST-2014,2026-04-18T09:20:00,27 Apr 2026 07:00,Stockpile Volume,Completed,3250,P-02,Normal,No
+JB-3026,ST-2016,22-04-26,2026-05-01 07:30,construction progress,Completed,2100,P-01,high,0
+JB-3027,ST-2017,2026.04.25,03/05/2026 06:45,Habitat survey,In Progress,3900,P-04,High,yes
+JB-3028,ST-2009,01/05/2026,2026-05-08 08:15,Roof Inspection,Completed,"1,050",P-01,urgent,N
+JB-3029,ST-2012,2026-05-05 14:10,13 May 2026 06:10,Thermal inspection,Completed,"$2,300",P-03,Normal,No
+JB-3030,ST-2004,May 9 2026,2026/05/18 07:00,Wetland survey,Scheduled,1750,P-04,low,Y
+JB-3031,ST-2006,2026-05-13T11:00:00+09:30,21-05-2026 08:00,roof inspection,Completed,1350,P-02,High,false
+JB-3032,ST-2018,17/05/26,2026-05-25 05:45,Thermal Inspection,Completed,"AUD 3,550",P-03,URGENT,No
+JB-3033,ST-2019,2026/05/22,31/05/2026 07:20,Coastal erosion survey,Weather Hold,2750,P-02,High,Yes
+JB-3034,ST-2002,2026-06-01,09 Jun 2026 06:50,Orthomosaic,Completed,2350,P-01,Normal,N
+JB-3035,ST-2011,04-06-2026 16:05,2026-06-14T06:00:00+09:30,Corridor mapping,Completed,7200,P-05,normal,0
+JB-3036,ST-2007,2026-06-08,17/06/2026 06:15,Topographic survey,On hold,4350,P-02,High,Y
+JB-3037,ST-9999,12/06/2026,2026-06-21 07:00,Site inspection,Completed,"$1,100",P-06,Normal,No

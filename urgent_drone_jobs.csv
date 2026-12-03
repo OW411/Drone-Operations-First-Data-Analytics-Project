@@ -1,0 +1,7 @@
+job_id,site_id,request_date,scheduled_start,service,job_status,quoted_amount_aud,pilot_id,priority_level,urgency_level
+JB-3007,ST-2010,2026-01-21 20:30:00+10:30,2026-01-29 10:30:00+10:30,vegetation_mapping,in_progress,2750.0,P-04,normal,moderate
+JB-3011,ST-2013,2026-02-11 10:30:00+10:30,2026-02-19 18:00:00+10:30,habitat_survey,in_progress,1800.0,P-04,low,low
+JB-3017,ST-2019,2026-05-03 09:30:00+09:30,2026-03-13 18:00:00+10:30,coastal_erosion_survey,in_progress,2600.0,P-02,high,high
+JB-3027,ST-2017,2026-04-25 09:30:00+09:30,2026-03-05 17:15:00+10:30,habitat_survey,in_progress,3900.0,P-04,high,high
+JB-3033,ST-2019,2026-05-22 09:30:00+09:30,2026-05-31 16:50:00+09:30,coastal_erosion_survey,in_progress,2750.0,P-02,high,high
+JB-3036,ST-2007,2026-06-08 09:30:00+09:30,2026-06-17 15:45:00+09:30,topographic_survey,in_progress,4350.0,P-02,high,high

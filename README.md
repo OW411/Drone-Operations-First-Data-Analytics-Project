@@ -4,7 +4,7 @@
 
 This project is an exploratory data analysis of a drone service operations using Python, Pandas and Matplotlib.
 
-The aim was to analyse a mock dataset of drone jobs, indentify patterns in service demand and quoted job values and explore how data could be used to undersetand and manage business operations.
+The aim was to analyse a mock dataset of drone jobs, identify patterns in service demand and quoted job values and explore how data could be used to understand and manage business operations.
 
 I completed this project as the final capstone of my introductory pandas learning roadmap, applying the skills I had developed throug a series of smaller exercises.
 
@@ -28,9 +28,9 @@ The datasets contain intentional inconsistencies to practise real-world data cle
 Note: The dataset is fictional and does not represent any actual financial results.
 
 ## Methodology
-1. Data preperation - import and concatenated the two quarterly CSV files using Pandas, and then cleaned the dataset by addressing missing values, duplicate records, inconsistent category names and data types.
+1. Data preparation - import and concatenated the two quarterly CSV files using Pandas, and then cleaned the dataset by addressing missing values, duplicate records, inconsistent category names and data types.
 2. Data Analysis - used filtering, grouping and aggregation to investigation: the frequency of different drone services, total and average quoted job values, differences in quoted values between services, job status distributions, jobs requiring further attention and created a custom urgency classification using functions and pandas to categorse jobs based on their status and priority.
-3. Data Visualisation - created three visulisations using Matplotlib including: jobs by service (bar chart), job status distribution (pie chart) and quatoed job value distribution (histogram).
+3. Data Visualisation - created three visualisations using Matplotlib including: jobs by service (bar chart), job status distribution (pie chart) and quatoed job value distribution (histogram).
 
 ## Key Findings
 The cleaned dataset produced the following results:

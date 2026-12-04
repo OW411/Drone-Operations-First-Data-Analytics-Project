@@ -49,7 +49,7 @@ Because the dataset is synthetic and relatively small, its results should be tre
 1. Download or clone this repository.
 2. Install the required Python packages:
     pip install -r requirements.txt
-3. Open analysis.ipynb in Jupyter Notebook or VS Code.
+3. Open first_data_analysis_project.ipynb in Jupyter Notebook or VS Code.
 4. Ensure the source CSV files are available in the data/ folder.
 5. Run the notebook cells in order.
 
